@@ -1,8 +1,0 @@
-1. Что такое индексы
-2. Описать Pipline
-3. Что выведет запрос:
-SELECT 1
-	FROM
-	(SELECT NULL AS VAL
-		FROM dual)
-		WHERE VAL IS NULL
