@@ -1,7 +1,5 @@
 # TBM
 
-## Task
-
 The task is in the **Task** folder.
 
 ## Task in English

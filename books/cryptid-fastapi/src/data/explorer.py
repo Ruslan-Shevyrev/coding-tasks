@@ -11,7 +11,7 @@ def row_to_model(row: tuple) -> Explorer:
 
 
 def model_to_dict(explorer) -> dict:
-    return explorer.dict()
+    return explorer.model_dump()
 
 
 def get_all() -> list[Explorer]:

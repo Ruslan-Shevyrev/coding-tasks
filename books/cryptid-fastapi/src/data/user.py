@@ -10,7 +10,7 @@ def row_to_model(row: tuple) -> User:
 
 
 def model_to_dict(creature) -> dict:
-    return creature.dict()
+    return creature.model_dump()
 
 
 def get_all() -> list[User]:

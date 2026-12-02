@@ -13,7 +13,7 @@ def row_to_model(row: tuple) -> Creature:
 
 
 def model_to_dict(creature) -> dict:
-    return creature.dict()
+    return creature.model_dump()
 
 
 def get_all() -> list[Creature]:
@@ -25,14 +25,15 @@ def get_all() -> list[Creature]:
     return [row_to_model(row) for row in curs.fetchall()]
 
 
-def get(id: int) -> Creature:
+def get(id: int) -> Creature | None:
     query = ('select id, name, country, area, description, aka '
              'from creature where id = :id')
     conn = db_connect.get_connection()
     curs = conn.cursor()
     params = {"id": id}
     curs.execute(query, params)
-    return row_to_model(curs.fetchone())
+    row = curs.fetchone()
+    return row_to_model(row) if row is not None else None
 
 
 def create(creature: CreatureNoId) -> int:
