@@ -1,13 +1,64 @@
-# Mark Lutz's Python Exercises
+# Упражнения по Python Марка Лутца
 
-Examples and exercise solutions based on Mark Lutz's Python book. The scripts use the Python standard library. GUI examples also require Tkinter.
+Учебные примеры по ООП, обработке исключений, работе с файлами и созданию интерфейсов на Tkinter. Здесь также есть справочник сотрудников с веб-формой и настольным интерфейсом.
 
-## Employees database
+Примеры используют стандартную библиотеку Python. Для графических примеров нужен Tkinter. Дополнительные пакеты через `pip` устанавливать не нужно.
 
-From the repository root, run the web example and open [the employee form](http://127.0.0.1:8000).
+## ООП и исключения
+
+| Пример | Что показывает |
+| --- | --- |
+| [Атрибуты](attrs/attrs.py) | Перехват обращения к отсутствующему атрибуту и присваивания через `__getattr__` и `__setattr__`. |
+| [Наследование](classes_oop/inheritance.py) и [иерархия животных](classes_oop/hierarchy_animal.py) | Создание подклассов и переопределение методов. |
+| [Заказ обеда](classes_oop/composition_order.py) и [сцена](classes_oop/scene.py) | Взаимодействие нескольких объектов в одном сценарии. |
+| [Перегрузка операторов](classes_oop/overloading/operator_overloading.py) и [подкласс списка](classes_oop/overloading/subclasses.py) | Операции над собственным типом и расширение поведения в подклассе. |
+| [Исключения](try_except/try_except.py), [собственное исключение](try_except/try_except_custom.py) и [обработчик ошибок](try_except/errors_handler.py) | Перехват исключений, создание своего типа ошибки и вывод трассировки. |
+
+Из корня репозитория можно запустить:
+
+```powershell
+python books/lutz/classes_oop/overloading/subclasses.py
+python books/lutz/try_except/errors_handler.py
+```
+
+Обработчик ошибок намеренно вызывает исключение и печатает трассировку.
+
+## Файлы и каталоги
+
+| Пример | Как попробовать |
+| --- | --- |
+| [Рекурсивный обход](os/list_files_recursive.py) и [обход через `os.walk()`](os/list_files_walk.py) | Укажите существующий каталог в `PATH` и запустите нужный файл. |
+| [Постраничный вывод](os/more.py) | Скрипт выводит собственный исходник по 10 строк. Нажмите `y` для следующей страницы. |
+| [Поиск самых больших и маленьких файлов](biggest_and_smallest_files/main.py) | Укажите каталог в `DIR_NAME`. Скрипт сортирует файлы `.py` по размеру и числу строк. |
+| [Разбиение и сборка файла](join_and_split_file/main.py) | Укажите копию исходного файла в `FILE` и отдельный пустой каталог для частей в `FOLDER`. |
+
+**Разбиение удаляет файлы из каталога частей, а сборка перезаписывает файл по пути `FILE`.**
+
+## Примеры Tkinter
+
+| Пример | Что показывает |
+| --- | --- |
+| [Модальные окна](gui/modal/main.py) | Диалог подтверждения, сообщения и предупреждения. |
+| [Выбор цвета](gui/set_color/main.py) | Выбор цвета фона и обработку щелчков мыши. |
+| [Переменные Tkinter](gui/variables/main.py) | Как связать состояние виджетов с переменными Tkinter. |
+| [Стандартные диалоги](gui/demo_dialog/main.py) и [обработка результата](gui/demo_dialog/main_with_return.py) | Выбор файла и цвета, вывод сообщений и ввод числа. |
+
+Запуск из папки `books/lutz`:
+
+```powershell
+python -m gui.modal.main
+python -m gui.demo_dialog.main_with_return
+```
+
+## Справочник сотрудников
+
+[Веб-версия](employees_db/web_server.py) и [настольная версия](employees_db/main_gui.py) используют общее хранилище `shelve` в `employees_db/db/`. Запись содержит ключ `pk`, имя, возраст, должность и зарплату.
+
+Запустите нужную версию из корня репозитория:
 
 ```powershell
 python books/lutz/employees_db/web_server.py
+python books/lutz/employees_db/main_gui.py
 ```
 
-Enter an employee key and click **Fetch** to look it up. Fill in the fields and click **Update** to create or edit a record. The web and Tkinter examples share the local shelf in `employees_db/db/`.
+Веб-форма открывается по адресу [127.0.0.1:8000](http://127.0.0.1:8000). Введите ключ сотрудника и нажмите **Fetch**, чтобы найти запись. Кнопка **Update** создаёт или обновляет запись. В настольной версии также можно очистить форму, удалить запись и посмотреть список ключей.
