@@ -1,6 +1,6 @@
 from tkinter import *
 from gui.modules.dialog_table import demos
-from gui.modules.Quitter import Quitter
+from gui.modules.quit_button import Quitter
 
 
 class Demo(Frame):

@@ -1,6 +1,6 @@
 import os
 
-PATH = 'C:\Test'
+PATH = r'C:\Test'
 
 
 def lister(curr_dir):

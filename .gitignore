@@ -28,3 +28,6 @@ dist/
 [Tt]humbs.db
 [Dd]esktop.ini
 ~$*
+
+# Local employee database
+/books/lutz/employees_db/db/

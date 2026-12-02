@@ -1,4 +1,7 @@
-from classes_oop.overloading.operator_overloading import MyList
+if __package__:
+    from .operator_overloading import MyList
+else:
+    from operator_overloading import MyList
 
 
 class MyListSub(MyList):
