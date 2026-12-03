@@ -2,7 +2,7 @@
 
 ## FastAPI BackgroundTasks
 
-[Example source](fastapi/main.py) · [Код примера](fastapi/main.py)
+[Example source](fastapi-background-tasks/main.py) · [Код примера](fastapi-background-tasks/main.py)
 
 The example sends an HTTP response before running a background task. Run the commands below in PowerShell from the repository root with the existing `.venv`.
 
@@ -10,7 +10,7 @@ The example sends an HTTP response before running a background task. Run the com
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install fastapi uvicorn
-.\.venv\Scripts\python.exe .\examples\fastapi\main.py
+.\.venv\Scripts\python.exe .\examples\fastapi-background-tasks\main.py
 ```
 
 Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) or run this command in a second terminal.
