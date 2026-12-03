@@ -9,6 +9,10 @@ A collection of programming exercises, interview assignments, and competition so
 - [Mark Lutz’s Python exercises](books/lutz/README.MD) — examples and solutions from the book.
 - [Cryptid FastAPI](books/cryptid-fastapi/README.MD) — a sample application from a FastAPI book.
 
+## Examples
+
+[Standalone code examples and small demos](examples/README.md).
+
 ## Interview assignments
 
 - [Colvir Java](interviews/colvir/java/README.MD) — object-oriented programming questions with answers.

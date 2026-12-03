@@ -9,6 +9,10 @@
 - [Упражнения по Python Марка Лутца](books/lutz/README.MD) — примеры и решения заданий из книги.
 - [Cryptid FastAPI](books/cryptid-fastapi/README.MD) — пример приложения из книги по FastAPI.
 
+## Примеры
+
+[Самостоятельные примеры кода и небольшие демонстрационные проекты](examples/README.md).
+
 ## Задания с собеседований
 
 - [Colvir Java](interviews/colvir/java/README.MD) — вопросы по объектно-ориентированному программированию с ответами.
